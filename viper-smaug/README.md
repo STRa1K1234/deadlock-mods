@@ -1,6 +1,6 @@
 ﻿# Smaug Viper — 1.0
 
-[Download / Скачать](Viper-Smaug-1.0.zip) · GameBanana (link after publishing)
+[Download / Скачать](Viper-Smaug-1.0.zip) · [GameBanana](https://gamebanana.com/mods/753164)
 
 ![Hero icons / Иконки героя](Viper-Smaug-1.0-icons.png)
 

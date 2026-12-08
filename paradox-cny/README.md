@@ -1,6 +1,6 @@
 ﻿# Paradox — Lunar New Year — 1.0
 
-[Download / Скачать](Paradox-CNY-1.0.zip) · GameBanana (link after publishing)
+[Download / Скачать](Paradox-CNY-1.0.zip) · [GameBanana](https://gamebanana.com/mods/753170)
 
 ![Hero icons / Иконки героя](Paradox-CNY-1.0-icons.png)
 

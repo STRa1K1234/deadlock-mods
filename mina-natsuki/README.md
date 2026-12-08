@@ -1,6 +1,6 @@
 # Natsuki Mina — 1.0
 
-[Download / Скачать](Mina-Natsuki-1.0.zip) · GameBanana (link after publishing)
+[Download / Скачать](Mina-Natsuki-1.0.zip) · [GameBanana](https://gamebanana.com/mods/753176)
 
 ![Hero icons / Иконки героя](Mina-Natsuki-1.0-icons.png)
 
